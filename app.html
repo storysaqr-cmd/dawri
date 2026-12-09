@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دوري — دفتر مواعيد الحلاق والعيادة</title>
+<meta name="description" content="دفتر مواعيد الحلاق والعيادة: احجز، شوف اليوم، اعرف الأوقات الفاضية، وابعت تأكيد واتساب. شغال من غير نت.">
+<meta name="theme-color" content="#3b2a63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==" sizes="192x192">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="دوري">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+  background:#f4f2f7;color:#1b1626;font-size:17px;line-height:1.5;
+  padding-bottom:86px;overscroll-behavior-y:contain;
+}
+header.top{
+  position:sticky;top:0;z-index:20;background:#3b2a63;color:#fff;
+  padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;align-items:center;gap:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,.16)
+}
+header.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top .sub{font-size:12px;opacity:.88;font-weight:500;display:block;margin-top:2px}
+.iconbtn{background:rgba(255,255,255,.16);border:0;color:#fff;width:42px;height:42px;border-radius:12px;font-size:19px;display:flex;align-items:center;justify-content:center}
+.iconbtn:active{background:rgba(255,255,255,.3)}
+main{padding:12px 12px 8px;max-width:640px;margin:0 auto}
+.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(16,28,43,.08)}
+h2{font-size:17px;margin:0 0 10px;font-weight:800}
+h3{font-size:15px;margin:0 0 6px;font-weight:700}
+.muted{color:#6b6478;font-size:14px}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.grow{flex:1;min-width:0}
+.big{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.blue{color:#3b2a63}.red{color:#c0392b}.amber{color:#9a7511}.green{color:#0f6b4f}
+button{font-family:inherit}
+.btn{border:0;border-radius:14px;background:#3b2a63;color:#fff;font-size:17px;font-weight:700;padding:14px 18px;min-height:52px;width:100%;display:block}
+.btn:active{transform:scale(.985);filter:brightness(.95)}
+.btn.sec{background:#ebe4f4;color:#3b2a63}
+.btn.acc{background:#c9962a}
+.btn.warn{background:#c0392b}
+.btn.ghost{background:#fff;color:#3b2a63;border:2px solid #d8cfe8}
+.btn.sm{min-height:42px;padding:8px 12px;font-size:15px;width:auto;border-radius:11px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;padding:11px 8px;text-align:center;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.stat b{display:block;font-size:21px;font-weight:800;line-height:1.2}
+.stat span{font-size:12.5px;color:#6b6478}
+.job{background:#fff;border-radius:14px;padding:12px 13px;margin-bottom:9px;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.job:active{background:#f6f9fc}
+.job .nm{font-weight:800;font-size:16px}
+.pill{font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.open{background:#faf0da;color:#9a7511}
+.pill.ready{background:#e6f2e9;color:#0f6b4f}
+.pill.delivered{background:#e6ebf1;color:#6b6478}
+.pill.canceled{background:#fbe4e1;color:#c0392b}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 10px}
+.chip{background:#fff;border:1.5px solid #ded7ea;color:#3b4b5c;border-radius:20px;padding:8px 14px;font-size:14px;font-weight:700;white-space:nowrap}
+.chip.on{background:#3b2a63;border-color:#3b2a63;color:#fff}
+.search{width:100%;border:1.5px solid #ded7ea;border-radius:13px;padding:13px 14px;font-size:16px;font-family:inherit;background:#fff;margin-bottom:10px}
+input,select,textarea{font-family:inherit}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#3b4b5c}
+.field input,.field select,.field textarea{
+  width:100%;border:1.5px solid #ded7ea;border-radius:12px;padding:13px 12px;font-size:17px;background:#fff;color:#1b1626
+}
+.field input:focus,.field textarea:focus{outline:2px solid #3b2a63;border-color:#3b2a63}
+.field .hint{font-size:12.5px;color:#857d92;margin-top:4px}
+nav.tabs{
+  position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;display:flex;
+  border-top:1px solid #e4ddef;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 12px rgba(16,28,43,.06)
+}
+nav.tabs button{flex:1;background:none;border:0;padding:9px 2px 10px;font-size:11.5px;color:#857d92;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.tabs button .ic{font-size:21px;line-height:1}
+nav.tabs button.on{color:#3b2a63}
+nav.tabs button.on .ic{transform:translateY(-1px)}
+#sheetWrap{position:fixed;inset:0;z-index:60;display:none}
+#sheetWrap.on{display:block}
+#sheetWrap .bd{position:absolute;inset:0;background:rgba(9,18,29,.5)}
+#sheetWrap .sh{position:absolute;left:0;right:0;bottom:0;background:#f4f7fb;border-radius:20px 20px 0 0;max-height:92vh;overflow-y:auto;padding:8px 14px calc(18px + env(safe-area-inset-bottom));animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.sh .bar{width:44px;height:5px;border-radius:5px;background:#d8cfe8;margin:4px auto 12px}
+#toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#1b1626;color:#fff;padding:11px 18px;border-radius:24px;font-size:14.5px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:opacity .2s;max-width:88%;text-align:center}
+#toast.on{opacity:.96}
+.lock{background:#fff8ec;border:1.5px dashed #e8a33d;border-radius:14px;padding:12px 13px;font-size:14.5px}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f0edf5;font-size:15px}
+.kv:last-child{border:0}
+.kv span:first-child{color:#6b6478}
+.kv b{font-weight:800}
+table.rep{width:100%;border-collapse:collapse;font-size:14.5px}
+table.rep th,table.rep td{padding:8px 6px;text-align:right;border-bottom:1px solid #f0edf5}
+table.rep th{color:#6b6478;font-size:13px;font-weight:700}
+#printArea{display:none}
+@media print{
+  body>*{display:none!important}
+  body>#printArea{display:block!important;padding:10px;font-size:14px}
+  @page{margin:12mm}
+}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="grow">
+    <h1 id="shopName">دوري</h1>
+    <span class="sub" id="topSub"></span>
+  </div>
+  <button class="iconbtn" onclick="openInstall()" aria-label="تثبيت">⬇️</button>
+  <button class="iconbtn" onclick="setTab('settings')" aria-label="الإعدادات">⚙️</button>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-t="home" onclick="setTab('home')" class="on"><span class="ic">📅</span>النهاردة</button>
+  <button data-t="book" onclick="setTab('book')"><span class="ic">🗓️</span>الحجوزات</button>
+  <button data-t="report" onclick="setTab('report')"><span class="ic">📊</span>التقرير</button>
+  <button data-t="settings" onclick="setTab('settings')"><span class="ic">⚙️</span>الإعدادات</button>
+</nav>
+
+<div id="sheetWrap" onclick="if(event.target.id==='sheetWrap'||event.target.className==='bd')closeSheet()">
+  <div class="bd"></div>
+  <div class="sh" id="sheetBody"></div>
+</div>
+<div id="toast"></div>
+<div id="printArea"></div>
+
+<script>
+/* ================== الأساسيات ================== */
+var K='dawri_v1';
+var FREE_APPT=20;
+var MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+var DAYS=['الأحد','الاتنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+var ST={booked:'محجوز',done:'تم',noshow:'مجاش',canceled:'ملغي'};
+
+function blank(){
+  return {shop:'',services:[
+      {id:'s1',name:'حلاقة',dur:45,price:70},
+      {id:'s2',name:'دقن',dur:20,price:40},
+      {id:'s3',name:'حلاقة + دقن',dur:60,price:100}
+    ],openH:10,closeH:23,off:[5],appts:[],counter:1,lic:{on:false,code:''}};
+}
+function load(){
+  try{ var d=JSON.parse(localStorage.getItem(K)||'null');
+    if(d&&d.appts){ if(!d.lic)d.lic={on:false,code:''}; if(!d.services)d.services=[]; if(!d.counter)d.counter=1; return d } }catch(e){}
+  return blank();
+}
+var db=load();
+function save(){ try{ localStorage.setItem(K,JSON.stringify(db)) }catch(e){ toast('مش قادر يحفظ — مساحة الموبايل مليانة') } }
+function uid(){ return 'a'+Date.now().toString(36)+Math.random().toString(36).slice(2,6) }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] }) }
+function num(v){
+  var s=String(v==null?'':v).replace(/[٠-٩]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'.indexOf(d) }).replace(/[^\d.\-]/g,'');
+  var n=parseFloat(s); return isNaN(n)?0:n;
+}
+function money(n){ return Math.round(num(n)).toLocaleString('en-US')+' ج.م' }
+function sh(n){ return Math.round(num(n)).toLocaleString('en-US') }
+function pad(n){ return String(n).padStart(2,'0') }
+function fmtDate(ts){ if(!ts) return '—'; var d=new Date(ts); return d.getDate()+' '+MONTHS[d.getMonth()] }
+function fmtTime(ts){ var d=new Date(ts),h=d.getHours(),m=d.getMinutes(),ap=h<12?'ص':'م',hh=h%12; if(hh===0)hh=12; return hh+':'+pad(m)+' '+ap }
+function fmtDT(ts){ return fmtDate(ts)+' · '+fmtTime(ts) }
+function startOfDay(ts){ var d=new Date(ts); d.setHours(0,0,0,0); return d.getTime() }
+function todayRange(){ var s=startOfDay(Date.now()); return [s,s+86399999] }
+function monthRange(ts){ var d=new Date(ts||Date.now()); return [new Date(d.getFullYear(),d.getMonth(),1).getTime(), new Date(d.getFullYear(),d.getMonth()+1,1).getTime()-1] }
+function inR(ts,r){ return ts>=r[0]&&ts<=r[1] }
+function full(){ return !!(db.lic&&db.lic.on) }
+function find(id){ for(var i=0;i<db.appts.length;i++){ if(db.appts[i].id===id) return db.appts[i] } return null }
+function svc(id){ for(var i=0;i<db.services.length;i++){ if(db.services[i].id===id) return db.services[i] } return null }
+function apptsIn(r){ return db.appts.filter(function(a){ return inR(a.at,r) && a.status!=='canceled' }) }
+function monthCount(){ return apptsIn(monthRange()).length }
+function dayList(ts){
+  var r=[startOfDay(ts),startOfDay(ts)+86399999];
+  return db.appts.filter(function(a){ return inR(a.at,r) }).sort(function(x,y){ return x.at-y.at });
+}
+function toast(m){ if(window.__silent) return; var t=document.getElementById('toast'); t.textContent=m; t.className='on'; clearTimeout(window.__tt); window.__tt=setTimeout(function(){ t.className='' },2200) }
+function sheet(html){ document.getElementById('sheetBody').innerHTML='<div class="bar"></div>'+html; document.getElementById('sheetWrap').className='on' }
+function closeSheet(){ document.getElementById('sheetWrap').className='' }
+var SECRET='DAWRI-EG-2026-7c2e91f4';
+function sha256Bytes(bytes){
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var l=bytes.length, withOne=l+1, padTo=Math.ceil((withOne+8)/64)*64;
+  var m=new Uint8Array(padTo); m.set(bytes); m[l]=0x80;
+  var bitLen=l*8, hi=Math.floor(bitLen/4294967296), lo=bitLen>>>0;
+  m[padTo-8]=(hi>>>24)&255; m[padTo-7]=(hi>>>16)&255; m[padTo-6]=(hi>>>8)&255; m[padTo-5]=hi&255;
+  m[padTo-4]=(lo>>>24)&255; m[padTo-3]=(lo>>>16)&255; m[padTo-2]=(lo>>>8)&255; m[padTo-1]=lo&255;
+  var w=new Array(64);
+  for(var off=0; off<padTo; off+=64){
+    for(var i=0;i<16;i++) w[i]=((m[off+i*4]<<24)|(m[off+i*4+1]<<16)|(m[off+i*4+2]<<8)|m[off+i*4+3])|0;
+    for(i=16;i<64;i++){
+      var s0=(rotr(w[i-15],7)^rotr(w[i-15],18)^(w[i-15]>>>3));
+      var s1=(rotr(w[i-2],17)^rotr(w[i-2],19)^(w[i-2]>>>10));
+      w[i]=(w[i-16]+s0+w[i-7]+s1)|0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(i=0;i<64;i++){
+      var S1=rotr(e,6)^rotr(e,11)^rotr(e,25);
+      var ch=(e&f)^((~e)&g);
+      var t1=(h+S1+ch+K[i]+w[i])|0;
+      var S0=rotr(a,2)^rotr(a,13)^rotr(a,22);
+      var mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)|0;
+      h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+  }
+  var out=new Uint8Array(32);
+  for(i=0;i<8;i++){ out[i*4]=(H[i]>>>24)&255; out[i*4+1]=(H[i]>>>16)&255; out[i*4+2]=(H[i]>>>8)&255; out[i*4+3]=H[i]&255; }
+  return out;
+}
+function rotr(x,n){ return (x>>>n)|(x<<(32-n)) }
+function utf8(str){
+  var out=[],i,c;
+  for(i=0;i<str.length;i++){
+    c=str.charCodeAt(i);
+    if(c<128) out.push(c);
+    else if(c<2048){ out.push(192|(c>>6),128|(c&63)); }
+    else { out.push(224|(c>>12),128|((c>>6)&63),128|(c&63)); }
+  }
+  return new Uint8Array(out);
+}
+function hmacSha256(keyStr,msgStr){
+  var key=utf8(keyStr), msg=utf8(msgStr);
+  if(key.length>64) key=sha256Bytes(key);
+  var ip=new Uint8Array(64), op=new Uint8Array(64);
+  for(var i=0;i<64;i++){ var k=i<key.length?key[i]:0; ip[i]=k^0x36; op[i]=k^0x5c; }
+  var inner=new Uint8Array(64+msg.length); inner.set(ip); inner.set(msg,64);
+  var ih=sha256Bytes(inner);
+  var outer=new Uint8Array(64+32); outer.set(op); outer.set(ih,64);
+  return sha256Bytes(outer);
+}
+function codeFor(i){
+  var h=hmacSha256(SECRET,'dawri-full-'+i), s='';
+  for(var k=0;k<12;k++) s+=String(h[k]%10);
+  return s;
+}
+function digitsOnly(s){
+  var map={'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9','۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9'};
+  return String(s||'').replace(/[٠-٩۰-۹]/g,function(d){return map[d]||''}).replace(/[^0-9]/g,'');
+}
+function prettyCode(c){ return c.slice(0,4)+'-'+c.slice(4,8)+'-'+c.slice(8,12) }
+function checkCode(input){
+  var c=digitsOnly(input);
+  if(c.length!==12) return false;
+  for(var i=1;i<=500;i++){ if(codeFor(i)===c) return true }
+  return false;
+}
+/* ================== الشاشات ================== */
+var tab='home', selDay=startOfDay(Date.now()), repMode='day';
+var view=document.getElementById('view');
+
+function setTab(t){ tab=t; var bs=document.querySelectorAll('nav.tabs button'); for(var i=0;i<bs.length;i++) bs[i].classList.toggle('on',bs[i].getAttribute('data-t')===t); render(); window.scrollTo(0,0) }
+
+function render(){
+  document.getElementById('shopName').textContent = db.shop||'دوري';
+  var d=dayList(Date.now()).filter(function(a){ return a.status==='booked' });
+  var next=d.filter(function(a){ return a.at>=Date.now() })[0];
+  document.getElementById('topSub').textContent = d.length+' حجز النهاردة'+(next?(' · الجاي '+fmtTime(next.at)):'');
+  if(tab==='home') view.innerHTML=vHome();
+  else if(tab==='book') view.innerHTML=vBook();
+  else if(tab==='report') view.innerHTML=vReport();
+  else view.innerHTML=vSettings();
+}
+
+function apptCard(a){
+  var s=svc(a.svcId);
+  return '<div class="job" onclick="openAppt(\''+a.id+'\')">'
+    +'<div class="row between"><div class="nm grow">'+fmtTime(a.at)+' · '+esc(a.cust||'بدون اسم')+'</div>'
+    +'<span class="pill '+a.status+'">'+ST[a.status]+'</span></div>'
+    +'<div class="muted" style="margin-top:3px">'+esc(a.svcName)+(a.phone?' · '+esc(a.phone):'')+'</div>'
+    +'<div class="row between" style="margin-top:6px;align-items:flex-end">'
+    +'<span class="muted" style="font-size:13.5px;white-space:nowrap">'+a.dur+' دقيقة</span>'
+    +'<b class="blue" style="white-space:nowrap">'+money(a.price)+'</b></div></div>';
+}
+
+function vHome(){
+  var today=dayList(Date.now());
+  var booked=today.filter(function(a){ return a.status==='booked' });
+  var done=today.filter(function(a){ return a.status==='done' });
+  var inc=done.reduce(function(s,a){ return s+num(a.price) },0);
+  var next=booked.filter(function(a){ return a.at>=Date.now() })[0];
+  var h='<div class="grid3" style="margin-bottom:12px">'
+    +'<div class="stat"><b class="blue">'+booked.length+'</b><span>حجز جاي</span></div>'
+    +'<div class="stat"><b class="green">'+done.length+'</b><span>خلصوا</span></div>'
+    +'<div class="stat"><b>'+sh(inc)+'</b><span>دخل النهاردة (ج.م)</span></div></div>';
+  h+='<button class="btn" onclick="openApptForm()" style="margin-bottom:12px">➕ حجز جديد</button>';
+  if(next){
+    h+='<div class="card" style="border:1.5px solid #cfc4e2"><h3>الجاي الساعة '+fmtTime(next.at)+'</h3>'
+      +'<div class="row between"><div class="grow"><b>'+esc(next.cust)+'</b><div class="muted">'+esc(next.svcName)+(next.phone?' · '+esc(next.phone):'')+'</div></div>'
+      +'<button class="btn sm acc" style="background:#c9962a;color:#fff;border:0" onclick="event.stopPropagation();waSheet(\''+next.id+'\')">💬 واتساب</button></div></div>';
+  }
+  if(today.length){
+    h+='<div class="card"><h3>حجوزات النهاردة ('+today.length+')</h3>'+today.map(apptCard).join('')+'</div>';
+  } else {
+    h+='<div class="card"><h3>مفيش حجوزات النهاردة</h3><p class="muted">سجّل أول حجز، وهتلاقي الأوقات الفاضية محسوبة لوحدها.</p>'
+      +'<button class="btn sec" style="margin-top:10px" onclick="seedDemo()">شوف مثال بحجوزات تجريبية</button></div>';
+  }
+  if(!full()) h+='<div class="lock"><b>النسخة المجانية</b><div class="muted" style="margin-top:4px">بتسجّل لحد '+FREE_APPT+' حجز في الشهر، وتشوف النهاردة بس. النسخة الكاملة بتفتح حجوزات بلا حدود، وأي يوم في الأسبوع بالأوقات الفاضية، وتقرير الشهر.</div><button class="btn sm" style="margin-top:10px;background:#3b2a63;color:#fff;border:0" onclick="openActivate()">عندي كود تفعيل</button></div>';
+  return h;
+}
+
+function dayChip(ts){
+  var d=new Date(ts), today=startOfDay(Date.now());
+  var lbl = ts===today?'النهاردة':(DAYS[d.getDay()]+' '+d.getDate());
+  return '<button class="chip '+(startOfDay(selDay)===ts?'on':'')+'" onclick="pickDay('+ts+')">'+lbl+'</button>';
+}
+function pickDay(ts){
+  var today=startOfDay(Date.now());
+  if(ts!==today && !full()){ openActivate(); return }
+  selDay=ts; render();
+}
+function vBook(){
+  var today=startOfDay(Date.now());
+  var h='<div class="chips">';
+  for(var i=0;i<7;i++){ h+=dayChip(today+i*86400000) }
+  h+='</div>';
+  var list=dayList(selDay);
+  var slots=freeSlots(selDay, (db.services[0]||{dur:30}).dur);
+  h+='<div class="card"><div class="row between"><b>'+DAYS[new Date(selDay).getDay()]+' '+fmtDate(selDay)+'</b>'
+    +'<span class="muted">'+list.length+' حجز</span></div>'
+    +'<div class="muted" style="margin-top:6px">'+(isOff(selDay)?'المحل إجازة اليوم ده':'فاضي: '+slots.length+' ميعاد')+'</div></div>';
+  if(!list.length) h+='<div class="card"><p class="muted" style="margin:0">مفيش حجوزات في اليوم ده.</p></div>';
+  else h+=list.map(apptCard).join('');
+  h+='<button class="btn" style="margin-top:10px" onclick="openApptForm()">➕ حجز جديد</button>';
+  return h;
+}
+
+/* ================== المواعيد ================== */
+function isOff(ts){ return (db.off||[]).indexOf(new Date(ts).getDay())>=0 }
+function minutesOf(ts){ var d=new Date(ts); return d.getHours()*60+d.getMinutes() }
+function freeSlots(dayTs, dur){
+  if(isOff(dayTs)) return [];
+  var o=db.openH*60, c=db.closeH*60, out=[];
+  var busy=dayList(dayTs).filter(function(a){ return a.status==='booked'||a.status==='done' })
+    .map(function(a){ var m=minutesOf(a.at); return [m,m+num(a.dur)] });
+  for(var m=o; m+dur<=c; m+=15){
+    var clash=false;
+    for(var i=0;i<busy.length;i++){ if(m<busy[i][1] && m+dur>busy[i][0]){ clash=true; break } }
+    if(!clash) out.push(m);
+  }
+  return out;
+}
+function hm(m){ return pad(Math.floor(m/60))+':'+pad(m%60) }
+function slotTs(dayTs, m){ return startOfDay(dayTs)+m*60000 }
+
+function vReport(){
+  var r=repMode==='day'?todayRange():monthRange();
+  var list=apptsIn(r);
+  var done=list.filter(function(a){ return a.status==='done' });
+  var noshow=list.filter(function(a){ return a.status==='noshow' });
+  var inc=done.reduce(function(s,a){ return s+num(a.price) },0);
+  var h='<div class="chips"><button class="chip '+(repMode==='day'?'on':'')+'" onclick="setRep(\'day\')">النهاردة</button>'
+    +'<button class="chip '+(repMode==='month'?'on':'')+'" onclick="setRep(\'month\')">الشهر'+(full()?'':' 🔒')+'</button></div>';
+  h+='<div class="grid2"><div class="stat"><b>'+list.length+'</b><span>حجوزات</span></div>'
+    +'<div class="stat"><b class="green">'+sh(inc)+'</b><span>دخل (ج.م)</span></div>'
+    +'<div class="stat"><b>'+done.length+'</b><span>تم</span></div>'
+    +'<div class="stat"><b class="red">'+noshow.length+'</b><span>مجاش</span></div></div>';
+  var byS={};
+  list.forEach(function(a){ byS[a.svcName]=(byS[a.svcName]||0)+1 });
+  var rows=Object.keys(byS).sort(function(x,y){ return byS[y]-byS[x] });
+  if(rows.length){
+    h+='<div class="card" style="margin-top:12px"><h3>أكتر خدمة مطلوبة</h3><table class="rep"><tr><th>الخدمة</th><th>عدد</th></tr>'
+      +rows.map(function(k){ return '<tr><td>'+esc(k)+'</td><td>'+byS[k]+'</td></tr>' }).join('')+'</table></div>';
+  }
+  if(repMode==='day'&&!full()){
+    h+='<div class="lock" style="margin-top:4px"><b>تقرير الشهر في النسخة الكاملة</b><div class="muted" style="margin-top:4px">تعرف شغلك في الشهر كله: عدد الحجوزات، دخل الشهر، وأكتر خدمة بتتطلب.</div><button class="btn sm" style="margin-top:10px;background:#3b2a63;color:#fff;border:0" onclick="openActivate()">افتح النسخة الكاملة</button></div>';
+  }
+  return h;
+}
+function setRep(m){ if(m==='month'&&!full()){ openActivate(); return } repMode=m; render() }
+
+function vSettings(){
+  var h='<div class="card"><h3>اسم المكان</h3>'
+    +'<div class="field"><input id="shopInput" placeholder="مثال: صالون النور — حلاقة رجالي" value="'+esc(db.shop)+'"></div>'
+    +'<button class="btn sec" onclick="saveShop()">حفظ الاسم</button></div>';
+  h+='<div class="card"><h3>مواعيد العمل</h3><div class="grid2">'
+    +'<div class="field"><label>من</label><input id="oh" inputmode="numeric" value="'+db.openH+'" placeholder="10"></div>'
+    +'<div class="field"><label>لـ</label><input id="ch" inputmode="numeric" value="'+db.closeH+'" placeholder="23"></div></div>'
+    +'<div class="muted" style="margin-bottom:8px">الساعات بنظام ٢٤ ساعة (10 = ١٠ الصبح، 23 = ١١ بالليل).</div>'
+    +'<div class="chips" style="padding-bottom:8px">'+DAYS.map(function(d,i){
+        return '<button class="chip '+((db.off||[]).indexOf(i)>=0?'':'on')+'" onclick="toggleOff('+i+')">'+d+'</button>' }).join('')+'</div>'
+    +'<div class="muted" style="margin-bottom:8px">المضلّل يعني يوم شغل. دوس على اليوم تقفله.</div>'
+    +'<button class="btn sec" onclick="saveHours()">حفظ المواعيد</button></div>';
+  h+='<div class="card"><h3>الخدمات والأسعار</h3>';
+  if(db.services.length){
+    h+=db.services.map(function(s){
+      return '<div class="kv"><span>'+esc(s.name)+' · '+s.dur+' دقيقة</span><b>'+money(s.price)+'</b></div>' }).join('');
+  } else h+='<div class="muted">مفيش خدمات لسه.</div>';
+  h+='<button class="btn sec" style="margin-top:10px" onclick="openSvcForm()">➕ ضيف خدمة</button></div>';
+  h+='<div class="card"><h3>النسخة</h3><div class="kv"><span>الحالة</span><b class="'+(full()?'green':'amber')+'">'+(full()?'النسخة الكاملة ✓':'النسخة المجانية')+'</b></div>'
+    +'<div class="kv"><span>حجوزات الشهر ده</span><b>'+monthCount()+(full()?'':' / '+FREE_APPT)+'</b></div>'
+    +'<button class="btn" style="margin-top:12px" onclick="openActivate()">'+(full()?'تغيير الكود':'عندي كود تفعيل')+'</button>'
+    +'<div class="muted" style="margin-top:8px;font-size:13.5px">الكود بيشتغل من غير نت، وبيتفضل محفوظ على الجهاز ده.</div></div>';
+  h+='<div class="card"><h3>نسخة احتياطية</h3><p class="muted">نزّل ملف فيه كل حجوزاتك وخدماتك، واحفظه على الواتساب. لو مسحت البرنامج أو غيّرت الموبايل ترجّع بيه كل حاجة.</p>'
+    +'<button class="btn sec" onclick="exportData()">⬇️ نزّل نسخة احتياطية</button>'
+    +'<label class="btn ghost" style="margin-top:10px;text-align:center;line-height:22px">⬆️ رجّع من نسخة<input type="file" accept=".json,application/json" style="display:none" onchange="importData(this)"></label></div>';
+  h+='<div class="card"><h3>تثبيت على الموبايل</h3><button class="btn sec" onclick="openInstall()">إزاي أثبّته؟</button></div>';
+  h+='<div class="card"><h3>معلومات</h3><div class="muted" style="font-size:14px">دوري — الإصدار ١.٠<br>بياناتك على الموبايل ده بس، مفيش سيرفر ولا حساب.</div>'
+    +'<button class="btn warn" style="margin-top:12px" onclick="wipeAll()">امسح كل البيانات</button></div>';
+  return h;
+}
+function saveShop(){ db.shop=(document.getElementById('shopInput').value||'').trim(); save(); render(); toast('تمام ✓') }
+function toggleOff(i){
+  if(!db.off) db.off=[];
+  var k=db.off.indexOf(i); if(k>=0) db.off.splice(k,1); else db.off.push(i);
+  save(); render();
+}
+function saveHours(){
+  var o=Math.round(num(document.getElementById('oh').value)), c=Math.round(num(document.getElementById('ch').value));
+  if(o<0||o>23||c<1||c>24||c<=o){ toast('راجع الساعات'); return }
+  db.openH=o; db.closeH=c; save(); render(); toast('اتحفظت المواعيد ✓');
+}
+function wipeAll(){
+  sheet('<h3>تمسح كل حاجة؟</h3><p class="muted">كل الحجوزات والخدمات هتتمسح من الجهاز.</p>'
+    +'<button class="btn warn" onclick="doWipe()">امسح خلاص</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">لا</button>');
+}
+function doWipe(){ db=blank(); save(); closeSheet(); setTab('home'); toast('اتمسح كله') }
+
+/* ================== حجز جديد / تعديل ================== */
+function dateInputVal(ts){ var d=new Date(ts); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()) }
+
+function openApptForm(id){
+  var a=id?find(id):null;
+  if(!a && !full() && monthCount()>=FREE_APPT){
+    sheet('<h3>وصلت لحد النسخة المجانية</h3><p class="muted">النسخة المجانية بتسجّل '+FREE_APPT+' حجز في الشهر، واستخدمت '+monthCount()+' منهم.</p><button class="btn" onclick="openActivate()">افتح النسخة الكاملة</button><button class="btn sec" style="margin-top:10px" onclick="closeSheet()">تمام</button>');
+    return;
+  }
+  if(!db.services.length){ sheet('<h3>ضيف خدمة الأول</h3><p class="muted">الحجز محتاج خدمة ومدة وسعر.</p><button class="btn" onclick="closeSheet();openSvcForm()">ضيف خدمة</button>'); return }
+  var day = a?startOfDay(a.at):startOfDay(Date.now());
+  var h='<h3>'+(a?'تعديل حجز':'حجز جديد')+'</h3>'
+    +'<div class="field"><label>الخدمة</label><select id="fSvc" onchange="refreshSlots()">'
+    +db.services.map(function(s){ return '<option value="'+s.id+'"'+(a&&a.svcId===s.id?' selected':'')+'>'+esc(s.name)+' · '+s.dur+' د · '+sh(s.price)+' ج</option>' }).join('')
+    +'</select></div>'
+    +'<div class="field"><label>اسم العميل *</label><input id="fCust" value="'+esc(a?a.cust:'')+'" placeholder="مثال: محمد علي"></div>'
+    +'<div class="field"><label>رقم الموبايل</label><input id="fPhone" inputmode="tel" value="'+esc(a?a.phone:'')+'" placeholder="01xxxxxxxxx"></div>'
+    +'<div class="field"><label>اليوم</label><input id="fDay" type="date" value="'+dateInputVal(day)+'" onchange="refreshSlots()"></div>'
+    +'<div class="field"><label>الميعاد</label><select id="fTime"></select><div class="hint">دي الأوقات الفاضية بس.</div></div>'
+    +'<div class="field"><label>ملاحظات</label><input id="fNote" value="'+esc(a?a.note:'')+'" placeholder="مثال: بيجي متأخر / عايز قصير"></div>'
+    +'<button class="btn" onclick="saveAppt('+(a?"'"+a.id+"'":'null')+')">'+(a?'حفظ التعديل':'سجّل الحجز')+'</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">إلغاء</button>';
+  sheet(h);
+  refreshSlots(a?a.at:0);
+}
+function refreshSlots(keepTs){
+  var el=document.getElementById('fTime'); if(!el) return;
+  var dv=document.getElementById('fDay').value;
+  var day=dv?new Date(dv+'T12:00:00').getTime():Date.now();
+  var s=document.getElementById('fSvc');
+  var so=svc(s?s.value:'');
+  var dur=so?num(so.dur):30;
+  var cur=el.value;
+  if(keepTs) cur=hm(minutesOf(keepTs));
+  el.innerHTML='';
+  if(isOff(day)){ el.innerHTML='<option value="">المحل إجازة اليوم ده</option>'; return }
+  var slots=freeSlots(day,dur);
+  if(!slots.length){ el.innerHTML='<option value="">مفيش أوقات فاضية اليوم ده</option>'; return }
+  slots.forEach(function(m){
+    var o=document.createElement('option'); o.value=hm(m); o.textContent=hm(m);
+    if(cur&&o.value===cur) o.selected=true;
+    el.appendChild(o);
+  });
+}
+function saveAppt(id){
+  var cust=(document.getElementById('fCust').value||'').trim();
+  if(!cust){ toast('اكتب اسم العميل'); return }
+  var s=svc(document.getElementById('fSvc').value);
+  if(!s){ toast('اختار الخدمة'); return }
+  var dv=document.getElementById('fDay').value, tv=document.getElementById('fTime').value;
+  if(!dv||!tv){ toast('اختار اليوم والميعاد'); return }
+  var at=new Date(dv+'T'+tv+':00').getTime();
+  if(isNaN(at)){ toast('الميعاد مش صح'); return }
+  var a=id?find(id):null;
+  if(!a){
+    if(!full() && monthCount()>=FREE_APPT){ closeSheet(); openActivate(); return }
+    a={id:uid(),no:db.counter++,cust:'',phone:'',svcId:'',svcName:'',dur:0,price:0,at:at,status:'booked',note:'',createdAt:Date.now()};
+    db.appts.push(a);
+  }
+  a.cust=cust;
+  a.phone=(document.getElementById('fPhone').value||'').trim();
+  a.svcId=s.id; a.svcName=s.name; a.dur=num(s.dur); a.price=num(s.price);
+  a.at=at; a.note=(document.getElementById('fNote').value||'').trim();
+  save(); closeSheet(); render();
+  toast(id?'اتحفظ التعديل ✓':'اتسجل الحجز ✓');
+  if(!id) waSheet(a.id,'confirm');
+}
+
+/* ================== تفاصيل الحجز ================== */
+function openAppt(id){
+  var a=find(id); if(!a) return;
+  var h='<div class="row between"><h3 style="margin:0">'+fmtDT(a.at)+'</h3><span class="pill '+a.status+'">'+ST[a.status]+'</span></div>'
+    +'<div style="margin-top:12px">'
+    +'<div class="kv"><span>العميل</span><b>'+esc(a.cust)+'</b></div>'
+    +(a.phone?'<div class="kv"><span>الموبايل</span><b dir="ltr">'+esc(a.phone)+'</b></div>':'')
+    +'<div class="kv"><span>الخدمة</span><b>'+esc(a.svcName)+' · '+a.dur+' دقيقة</b></div>'
+    +'<div class="kv"><span>السعر</span><b class="blue">'+money(a.price)+'</b></div>'
+    +(a.note?'<div class="kv"><span>ملاحظات</span><b style="max-width:62%;text-align:left">'+esc(a.note)+'</b></div>':'')
+    +'</div>';
+  if(a.status==='booked'){
+    h+='<button class="btn" style="margin-top:14px;background:#0f6b4f" onclick="setStatus(\''+a.id+'\',\'done\')">✅ تم — خلص الحجز</button>'
+      +'<div class="grid2" style="margin-top:10px">'
+      +'<button class="btn sec" onclick="setStatus(\''+a.id+'\',\'noshow\')">مجاش</button>'
+      +'<button class="btn ghost" onclick="setStatus(\''+a.id+'\',\'canceled\')">ألغي</button></div>';
+  } else {
+    h+='<button class="btn sec" style="margin-top:14px" onclick="setStatus(\''+a.id+'\',\'booked\')">رجّعه محجوز</button>';
+  }
+  h+='<button class="btn sec" style="margin-top:10px" onclick="waSheet(\''+a.id+'\')">💬 رسالة واتساب</button>';
+  h+='<div class="grid2" style="margin-top:10px">'
+    +'<button class="btn sec" onclick="openApptForm(\''+a.id+'\')">✏️ تعديل</button>'
+    +'<button class="btn ghost" onclick="delAppt(\''+a.id+'\')">🗑 حذف</button></div>';
+  sheet(h);
+}
+function setStatus(id,st){ var a=find(id); if(!a) return; a.status=st; save(); closeSheet(); render(); toast('اتحفظ ✓') }
+function delAppt(id){
+  sheet('<h3>تحذف الحجز؟</h3><button class="btn warn" onclick="doDelAppt(\''+id+'\')">امسح</button><button class="btn sec" style="margin-top:10px" onclick="closeSheet()">لا</button>');
+}
+function doDelAppt(id){ db.appts=db.appts.filter(function(a){ return a.id!==id }); save(); closeSheet(); render(); toast('اتمسح') }
+
+/* ================== رسائل واتساب ================== */
+function waPhone(p){
+  var d=String(p||'').replace(/[^\d]/g,'');
+  if(!d) return '';
+  if(d.indexOf('00')===0) d=d.slice(2);
+  if(d.indexOf('20')===0) return d;
+  if(d.charAt(0)==='0') return '20'+d.slice(1);
+  if(d.length===10) return '20'+d;
+  return d;
+}
+function waMsg(a,kind){
+  var shop=db.shop||'المحل';
+  if(kind==='remind') return 'أهلاً '+a.cust+'، فاكر ميعادك النهاردة الساعة '+fmtTime(a.at)+' في '+shop+'؟ مستنيينك. ('+a.svcName+')';
+  if(kind==='thanks') return 'شكراً '+a.cust+' على زيارتك لـ'+shop+'. نورتنا ومستنيينك تاني.';
+  return 'أهلاً '+a.cust+'، ميعادك في '+shop+' يوم '+fmtDate(a.at)+' الساعة '+fmtTime(a.at)+' — '+a.svcName+'. لو محتاج تغيّره كلمنا.';
+}
+function sendWa(id,kind){
+  var a=find(id); if(!a) return;
+  var ph=waPhone(a.phone);
+  var txt=encodeURIComponent(waMsg(a,kind));
+  window.open(ph?('https://wa.me/'+ph+'?text='+txt):('https://wa.me/?text='+txt),'_blank');
+}
+function waSheet(id,kind){
+  var a=find(id); if(!a) return;
+  var k=kind||'confirm';
+  sheet('<h3>رسالة للعميل</h3><p class="muted">اختار الرسالة، وهتفتح في واتساب جاهزة.</p>'
+    +'<div class="card" style="background:#f3eefa;margin:10px 0"><div style="font-size:15px;line-height:1.6">'+esc(waMsg(a,k))+'</div></div>'
+    +'<button class="btn" onclick="sendWa(\''+a.id+'\',\''+k+'\')">📲 افتح واتساب وابعت</button>'
+    +'<div class="grid3" style="margin-top:10px">'
+    +'<button class="btn sec sm" style="width:100%" onclick="waSheet(\''+a.id+'\',\'confirm\')">تأكيد</button>'
+    +'<button class="btn sec sm" style="width:100%" onclick="waSheet(\''+a.id+'\',\'remind\')">تذكير</button>'
+    +'<button class="btn sec sm" style="width:100%" onclick="waSheet(\''+a.id+'\',\'thanks\')">شكر</button></div>'
+    +'<button class="btn ghost" style="margin-top:10px" onclick="closeSheet()">قفل</button>');
+}
+
+/* ================== الخدمات ================== */
+function openSvcForm(id){
+  var s=id?svc(id):null;
+  sheet('<h3>'+(s?'تعديل خدمة':'خدمة جديدة')+'</h3>'
+    +'<div class="field"><label>اسم الخدمة *</label><input id="sName" value="'+esc(s?s.name:'')+'" placeholder="مثال: حلاقة"></div>'
+    +'<div class="grid2"><div class="field"><label>المدة (دقيقة)</label><input id="sDur" inputmode="numeric" value="'+(s?sh(s.dur):'30')+'"></div>'
+    +'<div class="field"><label>السعر (ج.م)</label><input id="sPrice" inputmode="numeric" value="'+(s?sh(s.price):'')+'"></div></div>'
+    +'<button class="btn" onclick="saveSvc('+(s?"'"+s.id+"'":'null')+')">'+(s?'حفظ':'ضيف الخدمة')+'</button>'
+    +'<button class="btn sec" style="margin-top:10px" onclick="closeSheet()">إلغاء</button>');
+}
+function saveSvc(id){
+  var n=(document.getElementById('sName').value||'').trim();
+  if(!n){ toast('اكتب اسم الخدمة'); return }
+  var d=Math.round(num(document.getElementById('sDur').value))||30;
+  var p=num(document.getElementById('sPrice').value);
+  if(id){ var s=svc(id); s.name=n; s.dur=d; s.price=p }
+  else { db.services.push({id:'s'+Date.now().toString(36),name:n,dur:d,price:p}) }
+  save(); closeSheet(); render(); toast('اتحفظت ✓');
+}
+
+/* ================== نسخة احتياطية ================== */
+function exportData(){
+  try{
+    var blob=new Blob([JSON.stringify(db,null,1)],{type:'application/json'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='dawri-backup-'+dateInputVal(Date.now())+'.json';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove() },1500);
+    toast('نزلت النسخة ✓');
+  }catch(e){ toast('مش قادر ينزّل — جرب من كروم') }
+}
+function importData(input){
+  var f=input.files&&input.files[0]; if(!f) return;
+  var r=new FileReader();
+  r.onload=function(){
+    try{
+      var d=JSON.parse(r.result);
+      if(!d||!d.appts) throw new Error('bad');
+      db=d; if(!db.lic) db.lic={on:false,code:''}; if(!db.counter) db.counter=1;
+      save(); render(); toast('رجعت البيانات ✓');
+    }catch(e){ toast('الملف مش صح') }
+  };
+  r.readAsText(f);
+}
+
+/* ================== التفعيل ================== */
+function openActivate(){
+  sheet('<h3>كود التفعيل</h3>'
+    +'<p class="muted">الكود بيوصلك على الواتساب بعد التحويل على فودافون كاش (01060106203). اكتبه هنا مرة واحدة ويفضل محفوظ على الجهاز.</p>'
+    +'<div class="field"><label>الكود</label><input id="actCode" inputmode="numeric" placeholder="0000-0000-0000" style="text-align:center;letter-spacing:2px;font-size:20px"></div>'
+    +'<button class="btn" onclick="doActivate()">فعّل النسخة الكاملة</button>'
+    +'<button class="btn ghost" style="margin-top:10px" onclick="closeSheet()">بعدين</button>'
+    +'<div class="muted" style="margin-top:12px;font-size:13.5px">لو الكود مش شغال، ابعتلنا على واتساب 01552488196.</div>');
+}
+function doActivate(){
+  var v=(document.getElementById('actCode').value||'');
+  if(checkCode(v)){ db.lic={on:true,code:digitsOnly(v)}; save(); closeSheet(); render(); toast('النسخة الكاملة اتفعلت ✓') }
+  else toast('الكود مش صح — راجعه تاني');
+}
+
+/* ================== تثبيت ================== */
+function openInstall(){
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/i.test(ua);
+  var steps = ios
+    ? '<div class="card"><b>على الآيفون (سفاري):</b><div class="muted" style="margin-top:6px">١) دوس زرار المشاركة ⬆️ تحت.<br>٢) اختار «إضافة إلى الشاشة الرئيسية».<br>٣) دوس «إضافة».</div></div>'
+    : '<div class="card"><b>على الأندرويد (كروم):</b><div class="muted" style="margin-top:6px">١) من فوق على اليمين دوس النقط الثلاثة ⋮<br>٢) اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>٣) دوس «تثبيت».</div></div>';
+  sheet('<h3>ثبّت دوري على موبايلك</h3>'+steps
+    +'<div class="muted">بعد التثبيت هتلاقي أيقونة «دوري» على الشاشة، وتفتح على طول من غير نت.</div>'
+    +'<button class="btn" style="margin-top:14px" onclick="closeSheet()">تمام</button>');
+}
+
+/* ================== مثال ================== */
+function seedDemo(){
+  var now=Date.now(), base=startOfDay(now);
+  if(!db.shop) db.shop='صالون النور';
+  var demos=[
+    {cust:'محمد علي',phone:'01000000011',svcId:'s1',at:base+(11*60+30)*60000,status:'done'},
+    {cust:'حسن سيد',phone:'01000000012',svcId:'s3',at:base+(13*60)*60000,status:'booked'},
+    {cust:'كريم فؤاد',phone:'01000000013',svcId:'s2',at:base+(15*60+15)*60000,status:'booked'},
+    {cust:'عمرو ياسر',phone:'01000000014',svcId:'s1',at:base+(17*60)*60000,status:'booked'}
+  ];
+  demos.forEach(function(d){
+    if(db.appts.some(function(x){ return x.cust===d.cust })) return;
+    var s=svc(d.svcId)||{name:'خدمة',dur:30,price:50};
+    db.appts.push({id:uid(),no:db.counter++,cust:d.cust,phone:d.phone,svcId:s.id,svcName:s.name,dur:s.dur,price:s.price,at:d.at,status:d.status,note:'',createdAt:now});
+  });
+  save(); render(); toast('دي حجوزات مثال — امسحها وقت ما تحب');
+}
+
+/* ================== الإقلاع ================== */
+function params(){
+  var p={}, h=location.hash.replace(/^#/,'');
+  h.split('&').forEach(function(kv){ if(!kv) return; var a=kv.split('='); p[a[0]]=a.length>1?a[1]:'1' });
+  return p;
+}
+function boot(){
+  var p=params();
+  if(p.silent) window.__silent=1;
+  if(p.demo) seedDemo();
+  if(p.tab) tab=p.tab;
+  render();
+  if(p.appt){ var aa=(p.appt==='first'?db.appts[0]:find(p.appt)); if(aa) openAppt(aa.id) }
+  if(p.sheet==='new') openApptForm();
+  if(p.lic){ openActivate(); var el=document.getElementById('actCode'); if(el&&p.lic!=='1') el.value=decodeURIComponent(p.lic) }
+  if(p.selftest) runSelfTest();
+}
+
+/* ================== اختبار ذاتي ================== */
+function runSelfTest(){
+  var out=[], pass=0, fail=0;
+  function ok(name,cond,extra){ if(cond){ pass++; out.push('PASS  '+name) } else { fail++; out.push('FAIL  '+name+(extra?('  → '+extra):'')) } }
+  var backup=JSON.stringify(db);
+  try{
+    db=blank();
+    ok('الأرقام العربية', num('١٢٣')===123, num('١٢٣'));
+    ok('فلوس', money(1500)==='1,500 ج.م', money(1500));
+    ok('واتساب محلي', waPhone('01012345678')==='201012345678', waPhone('01012345678'));
+    var base=startOfDay(Date.now());
+    var s1=svc('s1');
+    ok('خدمة افتراضية موجودة', !!s1 && s1.dur===45);
+    ok('مفيش حجوزات', freeSlots(base,45).length>0, freeSlots(base,45).length);
+    var n0=freeSlots(base,45).length;
+    db.appts.push({id:'t1',no:1,cust:'محمد',phone:'01012345678',svcId:'s1',svcName:'حلاقة',dur:45,price:70,at:slotTs(base,11*60),status:'booked',note:'',createdAt:Date.now()});
+    var n1=freeSlots(base,45).length;
+    ok('الحجز بيقلل الأوقات الفاضية', n1<n0, n0+' → '+n1);
+    ok('ميعاد 11 مش فاضي', freeSlots(base,45).indexOf(11*60)<0);
+    ok('hm', hm(690)==='11:30', hm(690));
+    ok('رسالة تأكيد فيها الخدمة', waMsg(find('t1'),'confirm').indexOf('حلاقة')>0);
+    ok('رسالة تذكير فيها الساعة', waMsg(find('t1'),'remind').indexOf('11:00')>0);
+    var code=codeFor(1);
+    ok('كود التفعيل', checkCode(code)===true, code);
+    ok('كود غلط', checkCode('1111-2222-3333')===false);
+    save(); ok('الحفظ', load().appts.length===1);
+    render();
+    ok('الرئيسية فيها حجز النهاردة', document.getElementById('view').innerHTML.indexOf('محمد')>0);
+    setTab('book');
+    ok('الحجوزات بتعرض الحجز', document.getElementById('view').innerHTML.indexOf('محمد')>0);
+    setTab('report');
+    ok('التقرير شغال', document.getElementById('view').innerHTML.indexOf('حجوزات')>0);
+    setStatus('t1','done');
+    ok('الحالة اتغيرت', find('t1').status==='done');
+    setTab('report');
+    ok('الدخل اتحدث', document.getElementById('view').innerHTML.indexOf('70')>0);
+    db.lic={on:false,code:''}; db.appts=[]; db.counter=1;
+    for(var i=0;i<FREE_APPT;i++){ db.appts.push({id:'x'+i,no:i+1,cust:'ع'+i,svcId:'s1',svcName:'حلاقة',dur:45,price:70,at:base+60000*i,status:'booked',phone:'',note:'',createdAt:Date.now()}) }
+    save(); render(); openApptForm();
+    ok('الحد المجاني بيمنع', document.getElementById('sheetBody').innerHTML.indexOf('وصلت لحد')>0);
+    closeSheet();
+    db.lic={on:true,code:'test'}; openApptForm();
+    ok('الكاملة بتفتح الفورم', document.getElementById('sheetBody').innerHTML.indexOf('اسم العميل')>0);
+    closeSheet();
+  }catch(e){ fail++; out.push('FAIL  استثناء: '+e.message) }
+  db=JSON.parse(backup); save(); render();
+  var pre=document.createElement('pre');
+  pre.id='selftestOut';
+  pre.style.cssText='position:fixed;inset:0;z-index:999;background:#fff;color:#000;font-size:11px;padding:8px;overflow:auto;direction:ltr;text-align:left;white-space:pre-wrap';
+  pre.textContent='SELFTEST pass='+pass+' fail='+fail+'\n'+out.join('\n');
+  document.body.appendChild(pre);
+  window.__selftest={pass:pass,fail:fail,results:out};
+}
+
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}) });
+}
+
+boot();
+</script>
+</body>
+</html>
